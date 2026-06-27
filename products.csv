@@ -1,0 +1,34 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Wireless Earbuds,Electronics,49.99,26.24
+2,Bluetooth Speaker,Electronics,39.99,25.6
+3,Smartwatch,Electronics,129.99,77.53
+4,Laptop Stand,Electronics,24.99,14.24
+5,USB-C Hub,Electronics,19.99,9.62
+6,Webcam HD,Electronics,34.99,16.84
+7,Power Bank 10000mAh,Electronics,22.99,10.61
+8,Mechanical Keyboard,Electronics,59.99,37.39
+9,Air Fryer,Home & Kitchen,79.99,45.61
+10,Coffee Maker,Home & Kitchen,44.99,26.62
+11,Blender,Home & Kitchen,34.99,15.89
+12,Non-Stick Pan Set,Home & Kitchen,49.99,32.19
+13,Knife Set,Home & Kitchen,39.99,24.65
+14,Electric Kettle,Home & Kitchen,24.99,12.31
+15,Men's T-Shirt,Apparel,14.99,7.29
+16,Women's Hoodie,Apparel,29.99,14.6
+17,Running Shoes,Apparel,64.99,33.2
+18,Denim Jacket,Apparel,54.99,30.52
+19,Yoga Pants,Apparel,24.99,13.4
+20,Baseball Cap,Apparel,12.99,6.6
+21,Yoga Mat,Sports & Outdoors,19.99,11.44
+22,Dumbbell Set,Sports & Outdoors,49.99,23.89
+23,Camping Tent (2P),Sports & Outdoors,89.99,45.75
+24,Water Bottle,Sports & Outdoors,9.99,5.23
+25,Hiking Backpack,Sports & Outdoors,59.99,32.47
+26,Electric Toothbrush,Beauty & Personal Care,29.99,18.2
+27,Hair Dryer,Beauty & Personal Care,34.99,17.14
+28,Skincare Set,Beauty & Personal Care,44.99,24.87
+29,Perfume,Beauty & Personal Care,39.99,22.73
+30,Notebook Pack,Office Supplies,9.99,4.59
+31,Desk Organizer,Office Supplies,17.99,10.28
+32,Ergonomic Chair,Office Supplies,149.99,72.61
+33,Standing Desk,Office Supplies,199.99,92.6

@@ -1,0 +1,16 @@
+store_id,store_name,city,region
+1,Chicago Store,Chicago,North
+2,Minneapolis Store,Minneapolis,North
+3,Detroit Store,Detroit,North
+4,Dallas Store,Dallas,South
+5,Houston Store,Houston,South
+6,Atlanta Store,Atlanta,South
+7,New York Store,New York,East
+8,Boston Store,Boston,East
+9,Philadelphia Store,Philadelphia,East
+10,Los Angeles Store,Los Angeles,West
+11,San Francisco Store,San Francisco,West
+12,Seattle Store,Seattle,West
+13,Kansas City Store,Kansas City,Central
+14,Denver Store,Denver,Central
+15,St. Louis Store,St. Louis,Central

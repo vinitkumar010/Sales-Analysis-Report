@@ -1,0 +1,1201 @@
+customer_id,customer_name,segment,region,signup_date
+1,Patricia Harris,Corporate,South,2023-01-21
+2,Betty Johnson,Small Business,West,2022-05-03
+3,Linda Wilson,Consumer,South,2023-10-25
+4,Mary Garcia,Consumer,West,2022-07-04
+5,Sarah Sanchez,Consumer,South,2024-06-13
+6,Susan Walker,Corporate,West,2022-02-15
+7,Sofia Lee,Consumer,South,2023-06-24
+8,Lisa Sanchez,Corporate,West,2023-06-27
+9,Mark Anderson,Consumer,North,2024-09-13
+10,Lisa Smith,Consumer,East,2022-07-18
+11,Linda King,Consumer,South,2022-12-25
+12,Margaret Miller,Small Business,West,2022-11-27
+13,Daniel White,Small Business,West,2023-09-30
+14,Anthony Smith,Consumer,East,2024-01-31
+15,Betty Wilson,Consumer,North,2023-12-12
+16,Betty Gonzalez,Consumer,North,2022-11-11
+17,Wei Brown,Corporate,Central,2023-06-24
+18,Mark Gonzalez,Consumer,East,2023-11-26
+19,Margaret Johnson,Consumer,North,2022-04-16
+20,Margaret Ramirez,Consumer,West,2024-06-11
+21,David Ramirez,Consumer,North,2022-09-30
+22,Anthony Gonzalez,Small Business,East,2023-02-22
+23,Olivia King,Consumer,West,2022-09-02
+24,Wei Young,Consumer,West,2022-12-30
+25,Barbara Johnson,Small Business,Central,2022-10-12
+26,Thomas Johnson,Consumer,Central,2022-12-12
+27,James Jackson,Small Business,Central,2023-05-05
+28,Wei Garcia,Consumer,West,2022-03-22
+29,Thomas White,Consumer,South,2023-09-26
+30,David Thomas,Small Business,West,2023-05-24
+31,Jessica Lewis,Small Business,West,2023-11-09
+32,Charles Sanchez,Consumer,East,2022-12-15
+33,Michael King,Consumer,South,2024-04-17
+34,David Ramirez,Small Business,South,2024-07-13
+35,Sandra Miller,Small Business,South,2024-09-09
+36,Mary Smith,Consumer,West,2023-07-13
+37,Wei Rodriguez,Consumer,East,2023-12-27
+38,John Martin,Small Business,North,2023-10-05
+39,David Davis,Small Business,West,2023-08-04
+40,Matthew Harris,Consumer,South,2023-05-01
+41,Fatima Thomas,Corporate,West,2023-12-14
+42,Aiko Wilson,Consumer,West,2023-01-02
+43,Linda Miller,Small Business,North,2023-06-27
+44,Nancy Perez,Consumer,Central,2023-05-02
+45,Linda Clark,Consumer,Central,2023-05-18
+46,Margaret King,Consumer,Central,2023-05-15
+47,Patricia Taylor,Corporate,Central,2022-10-07
+48,Jennifer White,Consumer,Central,2023-07-27
+49,Aiko Lee,Consumer,North,2022-11-13
+50,Sarah Harris,Consumer,South,2024-07-19
+51,Lisa Young,Small Business,South,2022-09-12
+52,Mary Sanchez,Small Business,North,2022-05-17
+53,Emma Lewis,Consumer,South,2024-03-21
+54,Matthew White,Corporate,South,2022-01-06
+55,Liam Martin,Consumer,West,2024-06-05
+56,Joseph Ramirez,Consumer,East,2023-04-11
+57,Nancy Perez,Consumer,South,2024-04-02
+58,Olivia King,Small Business,West,2022-08-04
+59,Robert Brown,Small Business,West,2023-02-16
+60,Fatima Thomas,Corporate,West,2023-12-16
+61,Charles Taylor,Consumer,East,2023-03-15
+62,Betty Sanchez,Corporate,North,2023-11-20
+63,James Smith,Consumer,North,2023-10-23
+64,James Thomas,Consumer,Central,2023-09-04
+65,John Lopez,Consumer,East,2024-01-28
+66,Mark Wilson,Consumer,North,2022-11-08
+67,Robert Lopez,Consumer,South,2023-05-07
+68,Emma King,Consumer,Central,2023-02-03
+69,Elizabeth Jones,Small Business,West,2023-01-10
+70,Charles Young,Small Business,Central,2023-11-15
+71,Jessica White,Corporate,South,2022-01-27
+72,Wei Clark,Small Business,West,2023-01-24
+73,Aiko King,Small Business,East,2024-07-30
+74,John Smith,Corporate,South,2022-07-26
+75,Mark Gonzalez,Consumer,South,2022-02-08
+76,Fatima Thompson,Consumer,Central,2024-04-24
+77,Betty Miller,Consumer,Central,2022-12-15
+78,David Lewis,Consumer,North,2024-03-14
+79,Liam Martinez,Consumer,East,2024-09-17
+80,Liam Moore,Consumer,Central,2022-08-27
+81,Richard Thompson,Small Business,North,2023-01-13
+82,Karen Harris,Consumer,East,2022-04-10
+83,Liam Lopez,Corporate,East,2022-04-02
+84,Michael Ramirez,Corporate,West,2023-07-28
+85,Jessica Jones,Consumer,North,2023-07-08
+86,Christopher Thompson,Small Business,Central,2024-07-19
+87,Emma Wilson,Consumer,Central,2024-01-08
+88,Mark Hernandez,Consumer,West,2023-11-20
+89,Thomas Miller,Consumer,South,2023-02-01
+90,Anthony Johnson,Consumer,Central,2022-08-22
+91,Linda Smith,Small Business,North,2024-08-05
+92,Matthew Brown,Consumer,West,2022-03-25
+93,Emma Clark,Consumer,East,2022-04-22
+94,John Gonzalez,Consumer,South,2024-01-11
+95,Linda Smith,Small Business,West,2024-08-20
+96,Matthew King,Consumer,South,2022-01-13
+97,Wei Lee,Consumer,Central,2024-09-19
+98,Olivia Jackson,Corporate,South,2022-06-16
+99,Susan Anderson,Consumer,Central,2023-11-28
+100,John Thomas,Small Business,East,2022-10-08
+101,Wei Thomas,Small Business,West,2022-04-17
+102,Linda Ramirez,Consumer,South,2022-08-18
+103,Margaret Ramirez,Consumer,West,2024-09-13
+104,Thomas Rodriguez,Consumer,West,2023-08-26
+105,Mark Gonzalez,Corporate,Central,2024-07-29
+106,Robert Harris,Consumer,South,2023-07-06
+107,Robert King,Small Business,South,2024-09-14
+108,David Lee,Small Business,North,2024-08-27
+109,Anthony Gonzalez,Consumer,North,2023-02-19
+110,James Lee,Consumer,West,2024-03-23
+111,Priya Jones,Corporate,Central,2023-08-09
+112,Olivia Martinez,Small Business,North,2022-08-30
+113,William Smith,Corporate,Central,2022-07-27
+114,James Young,Consumer,South,2023-05-14
+115,John Lopez,Small Business,West,2023-07-15
+116,Sandra Taylor,Consumer,Central,2023-09-13
+117,Mary Hernandez,Consumer,West,2024-09-07
+118,Carlos Moore,Consumer,East,2022-04-02
+119,Carlos King,Small Business,West,2022-10-25
+120,Thomas Jones,Small Business,South,2024-07-15
+121,Elizabeth Taylor,Consumer,Central,2024-09-07
+122,Mary Gonzalez,Consumer,East,2022-08-29
+123,Daniel Thomas,Consumer,West,2022-07-01
+124,Matthew Williams,Small Business,East,2023-10-30
+125,Charles Lee,Consumer,West,2022-12-14
+126,Nancy Lee,Consumer,Central,2023-04-06
+127,Betty Wilson,Consumer,East,2022-02-09
+128,Nancy Robinson,Consumer,Central,2022-01-03
+129,Liam Smith,Consumer,East,2022-07-04
+130,Joseph Perez,Consumer,West,2023-01-04
+131,Lisa Johnson,Small Business,East,2022-09-10
+132,Michael Williams,Small Business,East,2023-06-17
+133,Sarah Anderson,Consumer,Central,2022-07-02
+134,Emma Taylor,Consumer,South,2023-06-20
+135,Matthew Taylor,Consumer,North,2023-11-11
+136,John Moore,Consumer,South,2023-07-12
+137,Sofia Jackson,Consumer,Central,2022-12-30
+138,Betty Garcia,Consumer,North,2022-01-08
+139,Christopher Garcia,Consumer,West,2024-04-30
+140,Sandra Walker,Consumer,North,2022-03-22
+141,Priya White,Consumer,South,2023-07-30
+142,David Brown,Consumer,North,2023-05-06
+143,Noah Johnson,Consumer,South,2022-10-07
+144,Robert Garcia,Corporate,West,2023-03-02
+145,Aiko Martin,Consumer,North,2023-09-03
+146,Noah Hernandez,Corporate,Central,2023-06-17
+147,Aiko Garcia,Consumer,South,2023-07-03
+148,Elizabeth Johnson,Consumer,South,2022-03-29
+149,Olivia Rodriguez,Small Business,East,2023-04-19
+150,Noah Robinson,Consumer,Central,2024-04-10
+151,Susan Hernandez,Corporate,West,2023-01-15
+152,James Perez,Consumer,Central,2022-05-20
+153,Olivia Wilson,Small Business,East,2022-06-14
+154,Robert Jackson,Small Business,South,2024-06-26
+155,Matthew Harris,Small Business,East,2023-09-17
+156,Aiko Thompson,Consumer,North,2022-08-21
+157,Aiko Johnson,Consumer,East,2023-06-27
+158,Jennifer Garcia,Consumer,East,2022-12-01
+159,Joseph Lewis,Consumer,East,2024-02-28
+160,Noah King,Small Business,East,2024-01-14
+161,Patricia Perez,Small Business,Central,2024-05-26
+162,Aiko Gonzalez,Consumer,West,2023-04-03
+163,Joseph Lewis,Consumer,Central,2022-08-18
+164,Barbara Johnson,Consumer,East,2023-11-25
+165,Liam Sanchez,Consumer,Central,2024-04-06
+166,Elizabeth Garcia,Consumer,South,2024-08-05
+167,Barbara Sanchez,Consumer,South,2023-09-04
+168,Sofia Lopez,Consumer,West,2024-03-01
+169,Olivia Davis,Small Business,North,2023-07-31
+170,William Lewis,Consumer,North,2024-07-14
+171,Daniel Smith,Consumer,Central,2022-06-15
+172,Liam Thompson,Corporate,East,2023-08-15
+173,Christopher Rodriguez,Small Business,South,2024-03-13
+174,Betty Harris,Small Business,South,2023-04-11
+175,Anthony Clark,Consumer,East,2022-02-02
+176,Lisa Harris,Consumer,Central,2024-07-03
+177,Mark Perez,Consumer,South,2023-10-26
+178,Michael Taylor,Corporate,North,2023-07-12
+179,Nancy Ramirez,Consumer,North,2022-10-27
+180,Wei Gonzalez,Consumer,East,2022-07-29
+181,Charles Young,Consumer,North,2022-02-06
+182,Sandra Thomas,Consumer,South,2022-10-22
+183,Mary Ramirez,Consumer,East,2022-06-05
+184,James Davis,Small Business,East,2023-01-09
+185,Elizabeth Jackson,Consumer,West,2024-03-11
+186,Margaret Young,Small Business,Central,2023-02-12
+187,John White,Consumer,Central,2023-08-19
+188,Olivia Williams,Small Business,West,2022-08-27
+189,Carlos Young,Corporate,East,2024-08-20
+190,Olivia Lee,Consumer,South,2022-01-14
+191,Michael King,Consumer,East,2022-05-03
+192,Charles Lewis,Consumer,South,2024-06-29
+193,Robert Martin,Consumer,South,2022-12-30
+194,Barbara Martin,Consumer,North,2023-03-13
+195,Fatima Perez,Small Business,North,2024-05-18
+196,Daniel Young,Consumer,East,2023-05-28
+197,William Johnson,Consumer,North,2022-05-20
+198,Patricia Sanchez,Consumer,Central,2023-11-23
+199,Olivia Hernandez,Small Business,Central,2024-03-26
+200,Noah Taylor,Consumer,South,2023-12-22
+201,Nancy Lee,Consumer,East,2023-08-21
+202,Barbara Miller,Consumer,North,2023-02-23
+203,Margaret Johnson,Consumer,East,2022-07-04
+204,Liam Sanchez,Consumer,East,2022-10-16
+205,Liam White,Corporate,Central,2023-04-29
+206,Liam Martin,Consumer,West,2022-02-21
+207,Carlos Rodriguez,Small Business,Central,2022-12-11
+208,Sofia Taylor,Consumer,Central,2023-11-20
+209,Matthew Williams,Consumer,West,2023-11-26
+210,Sandra Lopez,Consumer,West,2024-03-18
+211,Thomas Martinez,Small Business,North,2022-07-05
+212,Jessica White,Small Business,Central,2024-01-30
+213,Olivia Thomas,Small Business,North,2024-06-22
+214,Barbara Anderson,Small Business,North,2024-08-02
+215,Wei Martinez,Consumer,North,2022-06-30
+216,Christopher Perez,Corporate,Central,2024-01-02
+217,Linda Thompson,Small Business,West,2024-04-24
+218,Sarah Taylor,Small Business,East,2023-07-15
+219,Carlos Williams,Small Business,South,2023-12-26
+220,Emma Anderson,Small Business,West,2024-03-01
+221,Matthew Gonzalez,Consumer,Central,2023-09-08
+222,Mary Robinson,Consumer,Central,2023-06-13
+223,Wei Young,Small Business,West,2022-02-22
+224,Mark Thomas,Small Business,North,2024-02-08
+225,Matthew Martin,Small Business,North,2022-04-21
+226,Susan Robinson,Small Business,South,2022-08-22
+227,Matthew Smith,Corporate,North,2022-04-20
+228,Lisa Brown,Consumer,South,2024-03-08
+229,Olivia Garcia,Corporate,East,2024-06-22
+230,Carlos Harris,Small Business,West,2022-08-20
+231,Karen Lewis,Consumer,Central,2024-04-10
+232,Elizabeth Sanchez,Consumer,South,2024-02-19
+233,Jennifer Jones,Consumer,North,2023-06-03
+234,Karen Moore,Small Business,East,2024-03-26
+235,Noah Gonzalez,Consumer,North,2023-08-16
+236,Susan Hernandez,Small Business,East,2022-09-30
+237,Mark Rodriguez,Consumer,South,2024-05-12
+238,William Anderson,Small Business,Central,2024-01-06
+239,Carlos White,Consumer,East,2023-12-25
+240,Betty Moore,Consumer,West,2022-04-20
+241,Margaret Jones,Corporate,South,2023-05-11
+242,Wei Lewis,Corporate,East,2022-12-14
+243,Carlos Clark,Small Business,North,2024-05-28
+244,Charles Thomas,Small Business,North,2022-06-07
+245,Richard Harris,Corporate,West,2023-09-11
+246,Noah Miller,Small Business,Central,2024-05-21
+247,Priya Thompson,Consumer,East,2022-08-17
+248,Emma Walker,Consumer,South,2024-04-12
+249,Mark Lopez,Consumer,Central,2023-09-09
+250,Thomas Walker,Consumer,Central,2024-02-19
+251,Jennifer Jackson,Small Business,South,2023-03-09
+252,Carlos Ramirez,Consumer,Central,2022-04-13
+253,Patricia Martin,Small Business,South,2024-08-05
+254,Thomas Lopez,Consumer,South,2023-04-19
+255,Nancy Sanchez,Consumer,South,2024-05-21
+256,Mark Lopez,Small Business,East,2023-08-18
+257,Barbara Miller,Consumer,North,2022-11-20
+258,Joseph Young,Small Business,South,2022-01-02
+259,Carlos Lewis,Corporate,East,2023-03-28
+260,Emma Anderson,Small Business,Central,2022-10-26
+261,Wei Johnson,Small Business,West,2023-10-17
+262,Anthony Williams,Corporate,West,2022-02-01
+263,Mark Lee,Corporate,Central,2023-10-01
+264,Jennifer Jackson,Consumer,East,2022-11-08
+265,Noah Anderson,Small Business,East,2022-02-01
+266,Matthew White,Consumer,West,2023-04-19
+267,Linda Harris,Small Business,Central,2022-06-03
+268,Anthony Miller,Consumer,West,2022-02-02
+269,John Martin,Small Business,North,2022-01-02
+270,Michael Taylor,Consumer,West,2023-03-07
+271,Noah Perez,Consumer,Central,2023-08-14
+272,Linda Hernandez,Corporate,North,2022-01-12
+273,Sarah Robinson,Consumer,East,2023-11-26
+274,Aiko Davis,Small Business,East,2022-04-15
+275,Thomas Lopez,Corporate,West,2023-12-04
+276,Elizabeth Young,Corporate,North,2023-06-02
+277,Aiko Gonzalez,Consumer,Central,2022-03-20
+278,Nancy Johnson,Corporate,South,2023-11-21
+279,Joseph Hernandez,Consumer,East,2022-02-01
+280,Jennifer Rodriguez,Consumer,North,2023-12-11
+281,Linda Davis,Small Business,West,2022-12-06
+282,Michael Hernandez,Small Business,West,2023-08-21
+283,Nancy Sanchez,Consumer,North,2022-06-13
+284,Susan Hernandez,Small Business,West,2022-09-05
+285,Richard Harris,Small Business,South,2022-11-26
+286,Liam Davis,Small Business,Central,2023-10-21
+287,Sarah Garcia,Small Business,Central,2024-09-23
+288,John Ramirez,Consumer,East,2022-08-09
+289,Joseph King,Small Business,North,2024-05-18
+290,Priya White,Consumer,West,2024-01-06
+291,Karen White,Consumer,East,2023-08-02
+292,Liam Johnson,Consumer,West,2023-02-26
+293,Barbara Williams,Consumer,Central,2024-01-04
+294,Fatima Sanchez,Small Business,South,2022-08-26
+295,Susan Johnson,Consumer,Central,2022-03-11
+296,Susan Harris,Small Business,North,2023-01-27
+297,Margaret Johnson,Small Business,Central,2022-11-22
+298,Sofia Lopez,Consumer,Central,2022-08-26
+299,Priya Hernandez,Small Business,South,2023-03-25
+300,Barbara Robinson,Consumer,Central,2022-09-06
+301,Barbara Smith,Consumer,West,2023-01-15
+302,Olivia Lopez,Consumer,North,2023-12-07
+303,Margaret Anderson,Consumer,East,2022-04-22
+304,Susan Johnson,Consumer,Central,2024-07-25
+305,Mark Smith,Consumer,Central,2024-07-22
+306,Robert King,Consumer,West,2022-05-29
+307,Lisa Harris,Consumer,North,2023-08-04
+308,Daniel Martin,Consumer,Central,2022-05-24
+309,Linda Lee,Consumer,Central,2023-03-20
+310,Robert Perez,Consumer,North,2024-04-18
+311,Betty Martinez,Consumer,South,2023-09-10
+312,Linda Lopez,Consumer,North,2023-11-21
+313,Aiko Smith,Consumer,Central,2023-10-29
+314,Betty Ramirez,Consumer,North,2024-05-16
+315,Matthew Gonzalez,Small Business,Central,2022-10-16
+316,David Brown,Small Business,West,2023-10-30
+317,Jennifer Moore,Small Business,East,2024-05-18
+318,James White,Consumer,North,2022-11-25
+319,James Lopez,Consumer,Central,2023-01-16
+320,Mark Harris,Consumer,North,2023-03-21
+321,Noah Sanchez,Consumer,South,2024-01-30
+322,William Williams,Consumer,South,2023-04-25
+323,Mark Sanchez,Consumer,Central,2023-02-03
+324,Olivia Anderson,Consumer,East,2024-02-04
+325,Jennifer Lee,Consumer,Central,2024-06-17
+326,Matthew Hernandez,Consumer,West,2024-07-23
+327,Nancy Jackson,Consumer,Central,2023-09-10
+328,Anthony Lewis,Small Business,East,2023-08-04
+329,Liam Robinson,Small Business,North,2024-09-03
+330,Betty Harris,Consumer,West,2022-07-01
+331,Richard Walker,Small Business,North,2023-07-22
+332,Liam Martin,Consumer,North,2023-01-09
+333,Richard Perez,Small Business,West,2022-08-17
+334,William Anderson,Consumer,South,2022-12-27
+335,Linda White,Consumer,South,2022-09-13
+336,Patricia White,Small Business,West,2023-11-03
+337,Matthew Moore,Small Business,South,2023-03-28
+338,Robert King,Consumer,North,2022-06-28
+339,Olivia Anderson,Consumer,East,2022-08-20
+340,Susan Gonzalez,Consumer,North,2024-09-14
+341,Fatima Miller,Small Business,East,2023-03-19
+342,Emma Hernandez,Corporate,West,2024-03-29
+343,Patricia Sanchez,Consumer,Central,2022-03-21
+344,Sofia King,Consumer,North,2022-11-20
+345,Jennifer Brown,Consumer,West,2022-03-09
+346,Robert Clark,Consumer,South,2023-11-12
+347,John Perez,Small Business,West,2023-10-24
+348,Thomas Thompson,Consumer,West,2022-03-30
+349,Robert Gonzalez,Consumer,North,2022-06-20
+350,Sandra Thomas,Consumer,West,2024-09-08
+351,John Thomas,Consumer,West,2024-09-01
+352,Robert Martin,Corporate,West,2022-09-01
+353,Sandra Lee,Consumer,South,2024-02-27
+354,Wei King,Consumer,West,2024-02-22
+355,Carlos Wilson,Consumer,South,2022-12-08
+356,Christopher Johnson,Corporate,North,2023-05-25
+357,John Thompson,Corporate,South,2023-05-31
+358,Fatima Perez,Consumer,West,2024-05-01
+359,Barbara Moore,Consumer,South,2024-05-18
+360,Jennifer Williams,Small Business,West,2024-03-29
+361,Joseph Lee,Consumer,East,2023-11-26
+362,Sarah Wilson,Corporate,South,2024-04-02
+363,Matthew King,Corporate,North,2023-08-30
+364,John Garcia,Consumer,Central,2022-05-02
+365,Christopher Brown,Consumer,West,2022-03-21
+366,Barbara Young,Consumer,West,2022-11-08
+367,Susan Martin,Consumer,West,2024-05-01
+368,Wei Lewis,Consumer,South,2023-10-13
+369,Charles Walker,Consumer,East,2022-07-11
+370,Matthew Johnson,Consumer,South,2022-02-27
+371,Joseph Rodriguez,Consumer,North,2022-05-23
+372,William Ramirez,Consumer,East,2022-06-27
+373,Jessica King,Consumer,North,2022-08-21
+374,Mark Miller,Consumer,Central,2023-01-23
+375,Robert Johnson,Consumer,Central,2022-01-20
+376,Joseph Lee,Small Business,South,2022-07-09
+377,Robert Smith,Consumer,South,2022-08-30
+378,Christopher Moore,Consumer,West,2023-01-07
+379,David Lee,Small Business,Central,2023-05-04
+380,Patricia Moore,Consumer,North,2023-09-07
+381,Mark Lee,Corporate,North,2024-08-13
+382,Thomas Rodriguez,Corporate,South,2023-03-14
+383,Mark King,Small Business,South,2022-09-11
+384,Sofia Lee,Small Business,South,2023-01-22
+385,Nancy Davis,Consumer,North,2022-03-08
+386,Lisa Jackson,Consumer,West,2023-05-28
+387,Olivia Davis,Consumer,North,2024-01-17
+388,James White,Consumer,North,2024-08-14
+389,Christopher Walker,Consumer,East,2024-08-28
+390,Charles Miller,Small Business,East,2022-06-24
+391,Robert Jones,Small Business,South,2022-01-21
+392,Wei Ramirez,Small Business,North,2024-09-02
+393,Joseph Williams,Consumer,West,2024-02-14
+394,Matthew Martinez,Small Business,West,2023-04-20
+395,Mary Gonzalez,Consumer,West,2022-06-06
+396,Elizabeth Anderson,Consumer,South,2022-08-13
+397,Matthew Wilson,Consumer,North,2022-06-13
+398,Sandra Martin,Consumer,East,2024-06-05
+399,Christopher Young,Consumer,North,2022-09-16
+400,Sarah Lee,Small Business,Central,2024-09-05
+401,Sofia Miller,Consumer,East,2022-11-17
+402,Nancy Harris,Corporate,Central,2023-12-29
+403,Mary Lewis,Small Business,West,2024-03-28
+404,Priya Anderson,Consumer,West,2024-01-03
+405,Olivia King,Consumer,East,2022-06-01
+406,Sandra Harris,Small Business,South,2023-07-13
+407,Linda Smith,Small Business,East,2024-09-18
+408,Sofia Young,Small Business,South,2022-07-24
+409,Elizabeth Lee,Small Business,East,2022-07-08
+410,Richard Rodriguez,Consumer,South,2024-01-31
+411,Barbara Taylor,Consumer,North,2024-08-16
+412,Karen Hernandez,Small Business,East,2024-09-23
+413,Patricia Brown,Small Business,East,2022-05-18
+414,Noah Lee,Consumer,Central,2022-01-30
+415,Patricia Martin,Consumer,West,2023-05-26
+416,John White,Consumer,South,2023-07-16
+417,Patricia White,Small Business,South,2023-08-26
+418,Charles Jackson,Consumer,Central,2024-01-16
+419,Noah Walker,Small Business,East,2023-03-17
+420,Liam Robinson,Consumer,North,2022-03-30
+421,Margaret Hernandez,Small Business,Central,2022-06-23
+422,Jennifer Brown,Consumer,East,2023-11-17
+423,Susan Hernandez,Small Business,South,2023-08-11
+424,Elizabeth Williams,Consumer,North,2023-08-09
+425,Jennifer Taylor,Corporate,East,2024-07-29
+426,Fatima Sanchez,Small Business,Central,2023-04-07
+427,Karen Lee,Consumer,Central,2023-12-08
+428,Betty Brown,Consumer,South,2024-06-28
+429,Lisa Garcia,Consumer,West,2022-05-12
+430,Priya Martin,Small Business,West,2022-01-14
+431,Lisa Robinson,Consumer,East,2022-10-03
+432,Susan Martinez,Consumer,South,2024-04-24
+433,Jennifer Rodriguez,Consumer,East,2022-03-04
+434,Christopher Brown,Consumer,East,2022-12-14
+435,Joseph Moore,Small Business,East,2024-08-21
+436,Joseph Miller,Consumer,South,2023-02-23
+437,Susan Lee,Consumer,East,2023-12-27
+438,Olivia White,Consumer,East,2024-08-30
+439,Barbara King,Consumer,West,2023-02-22
+440,Michael Perez,Consumer,North,2024-09-07
+441,Carlos Ramirez,Small Business,North,2024-03-02
+442,Thomas Garcia,Consumer,South,2023-04-30
+443,Christopher Jones,Corporate,North,2023-11-01
+444,Carlos Thomas,Consumer,Central,2024-01-20
+445,Barbara White,Small Business,West,2022-12-22
+446,Fatima Young,Consumer,West,2023-06-29
+447,Patricia Perez,Consumer,Central,2023-10-22
+448,Margaret Wilson,Consumer,North,2023-07-15
+449,Margaret Sanchez,Consumer,South,2022-03-07
+450,John Davis,Consumer,South,2023-05-13
+451,Jennifer Thompson,Small Business,South,2022-04-04
+452,Robert Hernandez,Consumer,South,2022-04-05
+453,Margaret Lee,Consumer,North,2023-01-31
+454,Sofia Moore,Consumer,West,2023-07-12
+455,Mary Miller,Consumer,Central,2024-06-25
+456,Sofia King,Consumer,Central,2024-01-03
+457,Olivia Brown,Small Business,East,2024-06-01
+458,Barbara Hernandez,Consumer,North,2023-02-22
+459,Christopher Robinson,Consumer,West,2024-09-24
+460,Priya Clark,Small Business,East,2023-06-12
+461,Matthew Martin,Small Business,Central,2024-08-31
+462,Margaret Lewis,Consumer,South,2022-04-21
+463,David Johnson,Small Business,West,2022-11-11
+464,Lisa Perez,Small Business,West,2023-06-10
+465,Christopher Ramirez,Small Business,North,2022-08-28
+466,Carlos Moore,Small Business,North,2023-03-12
+467,Nancy Taylor,Small Business,East,2024-04-23
+468,Anthony King,Consumer,South,2022-11-22
+469,Sofia Ramirez,Small Business,North,2023-10-18
+470,James Davis,Consumer,East,2023-11-26
+471,Matthew Anderson,Consumer,East,2024-02-03
+472,Susan Lopez,Consumer,North,2024-02-28
+473,Richard Anderson,Consumer,North,2024-05-24
+474,Anthony Thompson,Consumer,South,2023-03-24
+475,Noah Wilson,Small Business,East,2023-02-17
+476,Susan Martin,Consumer,South,2024-08-24
+477,Nancy Jackson,Corporate,East,2024-01-24
+478,William Ramirez,Consumer,North,2022-11-01
+479,Charles Wilson,Consumer,Central,2023-06-25
+480,Sofia Taylor,Consumer,North,2023-04-14
+481,Matthew Wilson,Consumer,East,2022-08-15
+482,Susan Robinson,Consumer,East,2024-06-21
+483,Linda Johnson,Small Business,North,2024-09-16
+484,Jessica Lewis,Small Business,West,2023-08-06
+485,Christopher Lee,Consumer,West,2022-08-09
+486,Aiko Rodriguez,Corporate,West,2024-05-18
+487,Carlos White,Corporate,Central,2023-11-26
+488,Sofia Lopez,Corporate,North,2022-12-07
+489,Mark Perez,Consumer,East,2023-03-22
+490,Mark Brown,Small Business,West,2022-04-15
+491,Nancy Lopez,Consumer,West,2024-08-08
+492,Carlos Clark,Small Business,North,2022-09-26
+493,Noah Garcia,Small Business,South,2022-12-28
+494,Barbara Garcia,Consumer,East,2022-10-04
+495,James Lewis,Consumer,East,2022-07-16
+496,Fatima Martin,Consumer,Central,2023-06-22
+497,Linda Martin,Consumer,South,2023-04-08
+498,William White,Consumer,North,2024-03-29
+499,Christopher Gonzalez,Small Business,East,2023-03-27
+500,James Jackson,Consumer,Central,2023-12-16
+501,Barbara King,Small Business,West,2024-04-01
+502,Linda Harris,Consumer,Central,2024-04-09
+503,Karen Moore,Consumer,West,2023-01-19
+504,Liam Moore,Consumer,West,2023-07-04
+505,Aiko Lopez,Consumer,North,2024-07-30
+506,Mark Martinez,Consumer,East,2023-08-22
+507,Susan Moore,Consumer,North,2023-09-05
+508,Margaret Williams,Small Business,East,2024-01-11
+509,Mark Williams,Consumer,South,2022-01-12
+510,Barbara Smith,Consumer,South,2024-06-29
+511,Priya Harris,Small Business,North,2022-03-09
+512,Christopher Moore,Consumer,Central,2022-10-03
+513,Noah Robinson,Consumer,South,2023-01-20
+514,John Ramirez,Consumer,North,2023-03-07
+515,Sofia Hernandez,Consumer,South,2023-01-06
+516,Liam King,Consumer,South,2022-06-16
+517,Olivia Miller,Consumer,North,2022-12-12
+518,Karen Jackson,Consumer,West,2023-01-14
+519,Fatima Walker,Small Business,East,2022-11-08
+520,Noah Jones,Consumer,West,2023-08-04
+521,Noah Smith,Consumer,North,2022-05-21
+522,Robert Robinson,Consumer,East,2023-06-16
+523,Patricia Sanchez,Consumer,East,2023-01-23
+524,Jennifer Anderson,Consumer,South,2024-06-19
+525,Olivia Thompson,Consumer,South,2024-04-06
+526,Mark Gonzalez,Consumer,West,2022-01-31
+527,Wei Perez,Consumer,Central,2023-04-23
+528,Richard Perez,Consumer,East,2022-12-23
+529,Carlos Young,Small Business,South,2022-02-27
+530,Christopher Hernandez,Consumer,East,2022-06-15
+531,Lisa Gonzalez,Consumer,East,2022-07-27
+532,Thomas Moore,Consumer,North,2024-03-03
+533,Charles Lee,Consumer,Central,2023-04-21
+534,Liam Jackson,Consumer,East,2024-06-28
+535,David Lopez,Consumer,East,2023-07-04
+536,Robert Taylor,Small Business,North,2024-05-27
+537,Barbara Garcia,Consumer,East,2023-05-28
+538,Wei Garcia,Consumer,South,2023-05-07
+539,David King,Consumer,East,2023-05-27
+540,Thomas Wilson,Consumer,West,2024-04-07
+541,Patricia Miller,Corporate,North,2022-03-01
+542,Thomas Taylor,Small Business,East,2022-11-08
+543,John Jones,Consumer,Central,2024-07-15
+544,Jessica Young,Corporate,East,2024-05-22
+545,Elizabeth Lee,Consumer,South,2022-11-30
+546,Fatima Robinson,Corporate,East,2024-09-24
+547,Linda Sanchez,Small Business,East,2024-01-08
+548,Matthew Smith,Consumer,Central,2024-01-24
+549,Robert Rodriguez,Small Business,West,2023-12-02
+550,Sofia Thompson,Consumer,West,2023-02-12
+551,Noah Hernandez,Consumer,East,2023-09-25
+552,Richard Young,Consumer,Central,2022-04-11
+553,Noah Thomas,Small Business,North,2023-05-16
+554,Jessica Johnson,Consumer,Central,2023-10-29
+555,Priya Williams,Small Business,East,2022-01-23
+556,Emma Smith,Consumer,Central,2022-02-03
+557,Charles Jackson,Consumer,North,2023-12-21
+558,Wei Martinez,Consumer,West,2023-09-30
+559,Susan Ramirez,Consumer,Central,2024-03-14
+560,Nancy Robinson,Consumer,Central,2024-07-05
+561,Linda Moore,Consumer,South,2022-05-14
+562,Carlos Hernandez,Consumer,North,2022-11-14
+563,Priya Lewis,Consumer,North,2022-03-04
+564,Linda Garcia,Consumer,North,2022-03-24
+565,Margaret Hernandez,Small Business,East,2022-09-28
+566,Anthony Brown,Small Business,East,2023-03-10
+567,Jennifer Lopez,Small Business,North,2023-11-19
+568,Betty Lewis,Consumer,East,2024-04-24
+569,Elizabeth Thompson,Consumer,East,2023-10-29
+570,Aiko White,Small Business,North,2023-11-08
+571,Matthew Robinson,Consumer,West,2024-02-21
+572,Barbara Taylor,Consumer,West,2024-05-15
+573,Fatima Moore,Consumer,East,2023-01-05
+574,Michael Gonzalez,Consumer,Central,2023-02-20
+575,Mary Thomas,Consumer,East,2024-01-01
+576,Nancy King,Small Business,Central,2022-02-05
+577,William White,Corporate,West,2024-01-09
+578,Margaret Garcia,Consumer,Central,2023-11-14
+579,James Lee,Consumer,East,2023-10-29
+580,Elizabeth Martinez,Consumer,Central,2024-06-30
+581,Mary Perez,Small Business,South,2022-02-01
+582,John Taylor,Corporate,West,2022-01-10
+583,Matthew Sanchez,Small Business,West,2023-03-31
+584,Jessica Taylor,Consumer,South,2024-05-07
+585,Sandra Garcia,Consumer,Central,2022-12-08
+586,Michael Lopez,Consumer,East,2023-10-26
+587,Richard Miller,Small Business,East,2022-01-24
+588,David Davis,Small Business,North,2022-10-19
+589,Nancy Brown,Small Business,Central,2022-08-17
+590,Carlos Ramirez,Consumer,West,2023-04-19
+591,Betty Brown,Corporate,North,2022-08-28
+592,Wei Martin,Consumer,West,2024-02-16
+593,Thomas Sanchez,Consumer,South,2024-06-15
+594,Matthew Martinez,Consumer,East,2022-05-27
+595,Linda Brown,Consumer,West,2023-10-05
+596,James White,Small Business,North,2024-06-09
+597,Betty Jones,Consumer,North,2023-03-24
+598,Aiko Clark,Small Business,Central,2024-08-07
+599,Robert Garcia,Consumer,South,2023-07-01
+600,Richard Walker,Consumer,Central,2023-04-27
+601,Aiko Taylor,Corporate,Central,2023-06-12
+602,Priya Ramirez,Small Business,North,2022-07-16
+603,Fatima Sanchez,Consumer,West,2022-09-17
+604,Matthew Moore,Consumer,South,2024-09-08
+605,Patricia Lewis,Corporate,South,2023-11-30
+606,Jessica Johnson,Corporate,Central,2024-05-04
+607,Sandra Young,Consumer,North,2023-04-04
+608,Thomas Martin,Consumer,Central,2023-05-14
+609,William Martinez,Small Business,West,2024-07-15
+610,Christopher White,Small Business,South,2023-05-30
+611,Anthony Perez,Consumer,North,2023-02-07
+612,Richard Martinez,Corporate,East,2024-08-12
+613,James Young,Consumer,North,2023-09-28
+614,Karen Robinson,Corporate,North,2023-03-21
+615,Betty Wilson,Consumer,Central,2022-09-09
+616,Karen Clark,Consumer,North,2022-08-29
+617,Betty Martin,Consumer,South,2024-04-19
+618,Robert Smith,Consumer,South,2023-11-11
+619,Mark Brown,Consumer,East,2023-07-18
+620,Christopher Lopez,Small Business,East,2022-05-24
+621,Michael Miller,Small Business,Central,2023-02-24
+622,Patricia Thompson,Consumer,South,2022-07-24
+623,Mark Davis,Consumer,East,2023-08-17
+624,Margaret Clark,Consumer,East,2023-05-22
+625,John White,Small Business,Central,2023-12-28
+626,Mark White,Consumer,West,2022-06-01
+627,Daniel Thompson,Corporate,Central,2024-02-05
+628,Jennifer Martinez,Consumer,Central,2022-10-31
+629,John Perez,Small Business,West,2022-11-07
+630,Liam Jones,Small Business,South,2022-10-30
+631,Olivia Harris,Consumer,East,2022-07-01
+632,Liam Thomas,Small Business,Central,2023-06-27
+633,Linda Thomas,Consumer,South,2023-12-11
+634,Carlos Rodriguez,Consumer,South,2023-04-27
+635,Thomas Brown,Corporate,North,2022-05-10
+636,Olivia Smith,Small Business,East,2023-01-05
+637,Lisa Johnson,Small Business,East,2024-03-14
+638,Daniel Taylor,Consumer,North,2022-07-15
+639,Richard Garcia,Consumer,West,2022-06-07
+640,Thomas Lopez,Small Business,Central,2024-08-05
+641,James Taylor,Consumer,West,2024-02-26
+642,Patricia Moore,Consumer,East,2024-04-18
+643,Sofia Wilson,Small Business,South,2023-03-14
+644,Patricia White,Small Business,East,2023-12-08
+645,Aiko Jackson,Consumer,Central,2023-12-20
+646,Jennifer Gonzalez,Corporate,East,2024-08-10
+647,Jessica Martinez,Small Business,West,2023-09-18
+648,Mary Perez,Small Business,Central,2022-03-12
+649,Susan Williams,Small Business,East,2023-09-20
+650,Jessica Davis,Consumer,North,2022-01-20
+651,David Jones,Consumer,North,2024-07-23
+652,Robert Ramirez,Consumer,East,2022-12-22
+653,Charles Perez,Consumer,South,2022-07-25
+654,Emma Brown,Corporate,West,2023-11-03
+655,Joseph Thompson,Consumer,East,2024-02-25
+656,Mark Martin,Consumer,South,2024-07-30
+657,Linda Sanchez,Consumer,South,2022-06-29
+658,Jennifer Jones,Corporate,North,2024-01-08
+659,Betty Martin,Consumer,East,2023-06-04
+660,Michael Williams,Consumer,North,2024-01-11
+661,Mary White,Small Business,South,2023-08-27
+662,Emma Clark,Consumer,West,2022-10-25
+663,Karen Jackson,Consumer,South,2022-09-25
+664,Carlos Perez,Corporate,East,2023-11-08
+665,Aiko Young,Consumer,North,2023-06-10
+666,Mary Lewis,Consumer,East,2022-04-16
+667,Elizabeth Anderson,Consumer,East,2024-06-01
+668,Nancy Robinson,Small Business,West,2023-09-20
+669,Patricia Miller,Consumer,West,2024-07-28
+670,Elizabeth Rodriguez,Small Business,South,2024-01-10
+671,Jennifer Taylor,Consumer,East,2023-03-10
+672,Fatima Lee,Corporate,West,2024-05-11
+673,Patricia Lewis,Consumer,East,2022-01-10
+674,Margaret Taylor,Consumer,North,2022-08-31
+675,Karen Thompson,Consumer,West,2022-01-14
+676,Aiko Jones,Consumer,South,2022-03-04
+677,John King,Small Business,South,2023-01-08
+678,Elizabeth Moore,Small Business,East,2023-05-09
+679,Richard Williams,Consumer,North,2022-09-11
+680,Anthony Davis,Consumer,South,2023-03-04
+681,Jennifer Harris,Consumer,West,2023-01-04
+682,Olivia Rodriguez,Consumer,East,2023-03-31
+683,Noah Anderson,Consumer,South,2023-05-16
+684,David Gonzalez,Consumer,Central,2023-04-15
+685,Lisa Brown,Consumer,North,2024-02-04
+686,Susan Smith,Corporate,Central,2022-06-10
+687,Robert Martinez,Corporate,South,2024-05-31
+688,Karen Jackson,Consumer,Central,2022-01-08
+689,Barbara Clark,Consumer,North,2022-12-23
+690,Lisa Harris,Small Business,Central,2022-11-23
+691,Emma Thomas,Small Business,Central,2024-06-22
+692,Jennifer Perez,Consumer,Central,2023-11-08
+693,Thomas Lopez,Small Business,East,2023-02-19
+694,Nancy Rodriguez,Consumer,Central,2023-02-16
+695,Wei Thompson,Consumer,Central,2023-12-20
+696,Jennifer Moore,Consumer,North,2022-12-12
+697,Wei Wilson,Consumer,West,2023-08-06
+698,Carlos Rodriguez,Consumer,East,2022-09-03
+699,Charles Anderson,Small Business,East,2023-07-11
+700,Aiko King,Consumer,South,2023-02-16
+701,James Lewis,Consumer,East,2023-07-01
+702,James Lewis,Consumer,Central,2023-11-28
+703,Mark White,Small Business,Central,2023-01-27
+704,John Miller,Small Business,Central,2024-02-16
+705,Thomas Harris,Small Business,East,2023-07-15
+706,Wei Sanchez,Consumer,North,2024-01-02
+707,William Smith,Consumer,North,2023-05-01
+708,Michael Wilson,Consumer,East,2024-05-04
+709,Joseph Williams,Consumer,North,2024-03-14
+710,Mary Young,Consumer,West,2022-07-01
+711,Sofia Anderson,Consumer,North,2024-09-08
+712,Sarah Johnson,Consumer,West,2024-09-24
+713,Mark Williams,Consumer,East,2023-12-08
+714,Patricia Hernandez,Small Business,East,2024-07-18
+715,Sandra Johnson,Small Business,North,2023-01-09
+716,Priya Anderson,Consumer,West,2024-02-06
+717,Olivia Young,Consumer,North,2022-01-15
+718,Charles Lewis,Consumer,West,2022-07-14
+719,Margaret Garcia,Small Business,North,2022-09-16
+720,Priya Williams,Consumer,South,2024-06-08
+721,Olivia Perez,Small Business,West,2023-04-19
+722,Richard Hernandez,Consumer,East,2022-07-05
+723,Mary Robinson,Small Business,South,2023-05-23
+724,Joseph Thomas,Consumer,South,2022-05-14
+725,Betty Thompson,Small Business,North,2022-09-29
+726,Noah Williams,Corporate,Central,2022-11-21
+727,Wei Ramirez,Consumer,Central,2023-10-17
+728,Michael Perez,Consumer,Central,2024-03-25
+729,Patricia Young,Small Business,West,2024-02-13
+730,Karen Lopez,Consumer,North,2023-04-09
+731,Nancy Garcia,Consumer,East,2024-04-04
+732,Jennifer Harris,Small Business,East,2023-05-30
+733,Mark Miller,Corporate,South,2024-04-24
+734,David King,Consumer,East,2024-09-25
+735,Priya Clark,Small Business,South,2022-01-06
+736,Anthony Walker,Consumer,Central,2022-11-15
+737,Fatima Hernandez,Consumer,East,2023-02-11
+738,Sandra Perez,Consumer,South,2023-12-08
+739,Liam Young,Consumer,East,2022-01-06
+740,John Thomas,Consumer,Central,2023-08-10
+741,Matthew Brown,Corporate,East,2023-03-19
+742,Elizabeth Harris,Consumer,East,2024-05-18
+743,David Ramirez,Consumer,East,2023-04-15
+744,Christopher Lopez,Consumer,North,2023-04-07
+745,Noah Harris,Consumer,East,2024-04-12
+746,Anthony Moore,Consumer,East,2022-06-17
+747,Robert Thompson,Small Business,North,2023-10-11
+748,Elizabeth Perez,Consumer,West,2023-02-18
+749,Sofia Lopez,Consumer,South,2023-10-30
+750,Mark Wilson,Consumer,South,2024-02-19
+751,Joseph Lopez,Consumer,West,2024-08-18
+752,John Ramirez,Consumer,Central,2022-06-03
+753,Olivia Johnson,Corporate,South,2024-01-11
+754,Sofia Perez,Small Business,Central,2023-02-28
+755,Sandra Taylor,Consumer,West,2022-09-04
+756,Michael Thomas,Small Business,East,2024-01-08
+757,Lisa Rodriguez,Corporate,West,2022-08-05
+758,Thomas Walker,Corporate,Central,2022-03-04
+759,Karen Lopez,Small Business,South,2024-07-26
+760,Charles Hernandez,Small Business,West,2022-06-18
+761,Karen White,Consumer,West,2023-03-15
+762,Karen Williams,Corporate,North,2024-08-25
+763,Sofia Thompson,Small Business,Central,2022-08-21
+764,Elizabeth Ramirez,Consumer,Central,2022-10-30
+765,Liam Sanchez,Small Business,South,2022-12-09
+766,Lisa Thompson,Consumer,East,2023-07-18
+767,Wei Jones,Consumer,South,2023-05-21
+768,Lisa Thompson,Consumer,South,2024-04-02
+769,Carlos Rodriguez,Consumer,North,2023-07-29
+770,Barbara Taylor,Small Business,Central,2024-09-16
+771,William Martin,Consumer,Central,2023-05-05
+772,Jessica Rodriguez,Consumer,West,2023-11-19
+773,Michael Moore,Consumer,West,2023-02-21
+774,Wei Gonzalez,Small Business,North,2022-06-25
+775,Charles Gonzalez,Consumer,South,2024-05-19
+776,Patricia Davis,Consumer,East,2022-05-22
+777,Noah Ramirez,Consumer,East,2022-08-07
+778,Carlos Thomas,Consumer,Central,2023-07-31
+779,Linda Garcia,Consumer,East,2024-07-27
+780,Barbara Walker,Consumer,Central,2022-06-25
+781,Matthew Walker,Consumer,South,2023-06-06
+782,Nancy Brown,Consumer,South,2024-03-03
+783,Karen Gonzalez,Consumer,West,2023-04-04
+784,Joseph Gonzalez,Consumer,South,2022-08-26
+785,Anthony Thompson,Consumer,East,2022-08-27
+786,Richard Ramirez,Small Business,South,2024-01-31
+787,Thomas Robinson,Corporate,South,2023-02-02
+788,Sandra Moore,Consumer,Central,2024-02-02
+789,Thomas Jackson,Consumer,North,2023-04-14
+790,Priya Thompson,Consumer,North,2024-05-02
+791,William Smith,Small Business,East,2023-03-26
+792,William Young,Consumer,North,2024-02-13
+793,Linda Davis,Corporate,West,2023-01-15
+794,Sofia Hernandez,Consumer,North,2022-07-30
+795,Mark Lee,Consumer,South,2022-11-15
+796,Linda Hernandez,Consumer,Central,2024-08-19
+797,Sofia Jackson,Consumer,East,2023-09-04
+798,Charles Ramirez,Small Business,Central,2024-06-03
+799,Patricia Perez,Consumer,East,2022-12-06
+800,Richard Young,Consumer,West,2023-09-15
+801,Charles Ramirez,Consumer,South,2024-09-18
+802,Aiko Lopez,Consumer,South,2024-07-17
+803,Anthony Rodriguez,Consumer,West,2022-09-30
+804,Susan Harris,Corporate,East,2022-09-04
+805,William Sanchez,Consumer,South,2022-06-27
+806,Lisa Jones,Consumer,East,2022-02-25
+807,Joseph Lopez,Small Business,West,2023-02-16
+808,Carlos Thompson,Small Business,West,2024-01-28
+809,Patricia Thompson,Consumer,North,2023-03-17
+810,Mary Robinson,Corporate,Central,2023-03-06
+811,Nancy Lee,Small Business,North,2022-04-27
+812,Joseph Anderson,Consumer,Central,2023-08-07
+813,Robert Garcia,Corporate,West,2024-01-04
+814,Patricia Clark,Corporate,West,2024-05-23
+815,Sofia Thompson,Small Business,South,2023-07-15
+816,Linda Hernandez,Small Business,Central,2022-04-09
+817,Olivia Lewis,Consumer,East,2023-08-18
+818,James Robinson,Small Business,West,2022-04-14
+819,Betty Gonzalez,Consumer,Central,2022-09-04
+820,Margaret Robinson,Consumer,South,2023-03-08
+821,Carlos Walker,Consumer,West,2023-06-08
+822,Nancy Smith,Consumer,South,2022-12-26
+823,Christopher Anderson,Small Business,East,2022-12-17
+824,Linda Taylor,Consumer,South,2022-06-06
+825,Noah Taylor,Consumer,Central,2024-04-20
+826,Susan Davis,Small Business,Central,2023-01-20
+827,Priya Garcia,Small Business,South,2023-11-15
+828,Matthew Sanchez,Corporate,South,2023-02-12
+829,Jennifer Moore,Consumer,North,2023-12-16
+830,Richard Miller,Consumer,East,2024-02-13
+831,Fatima Taylor,Consumer,West,2023-07-05
+832,Wei White,Consumer,North,2024-06-18
+833,James Young,Small Business,South,2023-06-22
+834,Olivia Anderson,Consumer,West,2023-07-11
+835,Jessica Ramirez,Corporate,West,2023-02-24
+836,Margaret Young,Small Business,East,2022-08-20
+837,Lisa Anderson,Small Business,North,2022-11-10
+838,Mary Davis,Consumer,West,2024-07-05
+839,Jessica Robinson,Small Business,South,2022-02-13
+840,Mark Thompson,Small Business,South,2022-08-26
+841,Patricia Lewis,Corporate,South,2024-04-24
+842,Sofia Young,Consumer,South,2023-07-28
+843,John Hernandez,Small Business,West,2022-11-21
+844,Thomas Jackson,Consumer,East,2024-08-04
+845,Karen Perez,Small Business,East,2023-03-31
+846,John Rodriguez,Consumer,North,2023-03-07
+847,William Thompson,Consumer,Central,2022-08-11
+848,Daniel Robinson,Small Business,South,2022-06-20
+849,Matthew Martinez,Small Business,North,2023-11-22
+850,Sandra Harris,Small Business,West,2022-12-02
+851,Elizabeth Hernandez,Consumer,Central,2024-08-06
+852,Michael Taylor,Consumer,South,2024-07-15
+853,Sarah Hernandez,Consumer,East,2023-01-28
+854,Betty Thomas,Consumer,West,2022-11-10
+855,Barbara Gonzalez,Consumer,South,2022-03-03
+856,Anthony Clark,Consumer,West,2023-03-03
+857,Thomas Taylor,Consumer,Central,2022-03-29
+858,Betty Thomas,Consumer,Central,2023-09-19
+859,Olivia Robinson,Consumer,South,2023-10-25
+860,Olivia Lewis,Consumer,West,2023-11-25
+861,Charles Gonzalez,Consumer,Central,2024-01-31
+862,Mark Martin,Small Business,West,2023-02-12
+863,Wei Thomas,Consumer,West,2023-08-08
+864,Charles Thompson,Small Business,East,2023-10-04
+865,Mark Perez,Consumer,West,2022-05-03
+866,Charles Garcia,Small Business,North,2022-05-22
+867,Wei Brown,Consumer,Central,2022-06-06
+868,David Perez,Small Business,Central,2024-09-16
+869,Richard Rodriguez,Consumer,West,2024-09-04
+870,Sandra Walker,Small Business,North,2023-05-23
+871,Priya Jackson,Corporate,South,2023-03-11
+872,Elizabeth Johnson,Consumer,North,2023-05-16
+873,Jessica Walker,Small Business,North,2022-05-10
+874,Christopher Brown,Consumer,South,2022-09-11
+875,Thomas King,Consumer,North,2023-10-15
+876,Michael Johnson,Consumer,West,2022-04-13
+877,Betty Hernandez,Corporate,East,2024-08-21
+878,John Lopez,Consumer,East,2023-08-18
+879,Mary Thomas,Consumer,West,2022-10-03
+880,Matthew Young,Consumer,West,2024-08-01
+881,Aiko Gonzalez,Small Business,South,2022-09-09
+882,Jessica Perez,Consumer,South,2022-02-14
+883,Jessica Young,Consumer,South,2023-02-16
+884,William Lopez,Consumer,South,2022-03-23
+885,Carlos Martin,Consumer,South,2023-03-03
+886,Liam White,Consumer,South,2023-10-26
+887,Susan Johnson,Consumer,West,2023-08-16
+888,Karen White,Consumer,Central,2023-08-24
+889,Susan Lopez,Consumer,West,2024-09-18
+890,Nancy Wilson,Small Business,Central,2024-06-19
+891,Matthew Young,Small Business,West,2023-09-07
+892,Noah Williams,Consumer,Central,2022-09-29
+893,Robert Brown,Consumer,East,2023-08-17
+894,Priya Wilson,Small Business,North,2023-10-28
+895,Susan Miller,Consumer,West,2024-07-13
+896,Carlos Jones,Consumer,West,2023-10-07
+897,Susan Anderson,Small Business,Central,2023-12-14
+898,Thomas Ramirez,Consumer,Central,2024-08-15
+899,Fatima Jones,Consumer,North,2023-01-20
+900,Mary Jones,Consumer,North,2023-01-25
+901,James Martin,Consumer,East,2024-04-09
+902,Lisa Hernandez,Consumer,South,2022-03-07
+903,Karen Williams,Small Business,South,2023-04-22
+904,James Taylor,Consumer,West,2023-11-14
+905,Mark King,Consumer,East,2023-10-29
+906,Barbara Martin,Small Business,North,2024-03-15
+907,Charles Clark,Consumer,Central,2023-11-05
+908,Nancy Ramirez,Consumer,Central,2024-03-07
+909,Charles Davis,Consumer,South,2023-06-08
+910,Betty Thompson,Consumer,West,2024-02-11
+911,Charles Lopez,Consumer,East,2023-09-30
+912,Anthony Hernandez,Consumer,East,2022-09-29
+913,Jennifer Ramirez,Small Business,East,2022-05-16
+914,Michael Hernandez,Corporate,West,2022-07-09
+915,Betty Lopez,Consumer,Central,2023-06-14
+916,Lisa Thomas,Consumer,North,2024-04-13
+917,Patricia Hernandez,Corporate,South,2023-02-17
+918,Daniel Thompson,Consumer,East,2024-08-27
+919,Betty Harris,Consumer,East,2022-03-18
+920,Susan Wilson,Consumer,West,2024-09-24
+921,Jessica Robinson,Corporate,Central,2022-04-26
+922,Matthew Thompson,Consumer,North,2024-08-12
+923,Elizabeth Martinez,Consumer,Central,2022-04-22
+924,Anthony King,Consumer,Central,2023-11-07
+925,Patricia Taylor,Consumer,South,2022-08-03
+926,Michael Robinson,Consumer,Central,2023-07-31
+927,Lisa Jackson,Consumer,West,2022-03-21
+928,Anthony Young,Corporate,South,2022-06-22
+929,Mark Thomas,Consumer,East,2023-03-09
+930,Patricia Taylor,Consumer,South,2023-04-15
+931,Patricia Robinson,Consumer,East,2024-03-02
+932,Barbara Robinson,Consumer,South,2022-10-05
+933,Michael Smith,Consumer,South,2024-08-28
+934,Jennifer Garcia,Consumer,East,2023-06-01
+935,Priya Robinson,Small Business,North,2022-05-30
+936,Barbara Robinson,Consumer,North,2024-05-23
+937,Barbara Lewis,Consumer,Central,2023-03-16
+938,Emma Moore,Consumer,East,2023-04-05
+939,Noah King,Small Business,South,2023-03-18
+940,Sarah Brown,Consumer,Central,2022-03-10
+941,Mary Garcia,Consumer,North,2022-01-15
+942,Jessica Walker,Consumer,West,2023-02-20
+943,William Perez,Consumer,Central,2024-02-03
+944,Wei Martinez,Consumer,South,2022-03-22
+945,Mark Williams,Consumer,West,2022-09-02
+946,Fatima Garcia,Consumer,Central,2024-08-10
+947,John Davis,Consumer,South,2022-05-26
+948,Patricia Lee,Consumer,Central,2024-09-21
+949,William Wilson,Corporate,North,2024-07-06
+950,Michael Perez,Consumer,Central,2023-03-28
+951,Elizabeth Thomas,Small Business,North,2022-03-19
+952,Barbara Harris,Consumer,South,2024-01-27
+953,Susan Thompson,Corporate,Central,2024-08-06
+954,Sarah Gonzalez,Consumer,West,2022-03-18
+955,Margaret Clark,Small Business,North,2023-02-20
+956,Karen Ramirez,Consumer,North,2022-04-09
+957,John Sanchez,Consumer,Central,2022-08-25
+958,Matthew Martin,Consumer,South,2023-11-09
+959,Barbara Gonzalez,Consumer,North,2023-10-10
+960,Charles Sanchez,Small Business,Central,2022-08-13
+961,James Perez,Consumer,East,2022-12-01
+962,Margaret Ramirez,Small Business,North,2024-04-12
+963,Olivia Sanchez,Small Business,East,2023-04-05
+964,Noah Gonzalez,Consumer,West,2024-09-23
+965,Jessica Ramirez,Small Business,West,2024-09-21
+966,Linda Perez,Small Business,Central,2024-09-18
+967,James Garcia,Consumer,East,2023-12-02
+968,Wei Robinson,Corporate,South,2023-07-30
+969,Aiko Lee,Consumer,East,2023-07-25
+970,Sarah White,Small Business,East,2022-12-21
+971,Karen Clark,Consumer,North,2024-01-15
+972,Priya Lee,Small Business,Central,2023-05-04
+973,Daniel Martin,Consumer,Central,2022-03-02
+974,Margaret Johnson,Consumer,South,2023-02-20
+975,David Garcia,Consumer,South,2024-07-30
+976,Fatima King,Consumer,South,2023-12-16
+977,Lisa Smith,Consumer,Central,2023-05-10
+978,Carlos Harris,Consumer,Central,2024-03-21
+979,Charles Harris,Small Business,East,2022-09-13
+980,Charles King,Consumer,West,2024-03-01
+981,Sarah Harris,Consumer,Central,2023-03-03
+982,Wei Walker,Consumer,North,2022-08-02
+983,Lisa Rodriguez,Consumer,West,2023-10-12
+984,William Rodriguez,Consumer,North,2022-01-21
+985,Fatima Jones,Consumer,West,2024-03-18
+986,Mary Lewis,Corporate,South,2024-01-06
+987,Priya Davis,Consumer,North,2022-05-18
+988,David Gonzalez,Consumer,Central,2023-11-06
+989,Elizabeth Rodriguez,Small Business,South,2023-11-12
+990,Daniel Lee,Corporate,South,2024-02-21
+991,Priya Harris,Consumer,West,2023-01-29
+992,Thomas Johnson,Corporate,South,2023-07-30
+993,Jennifer Williams,Consumer,South,2022-07-26
+994,Karen Jones,Consumer,East,2022-01-07
+995,Jessica White,Small Business,North,2022-11-20
+996,Fatima Wilson,Consumer,West,2023-01-12
+997,Charles Harris,Corporate,East,2022-09-06
+998,Margaret Thomas,Small Business,South,2023-06-30
+999,Richard Miller,Small Business,South,2022-10-01
+1000,Jennifer White,Consumer,Central,2022-11-25
+1001,Thomas White,Consumer,East,2022-11-03
+1002,Margaret Williams,Consumer,Central,2022-05-18
+1003,Betty Lee,Small Business,East,2024-03-22
+1004,Karen Young,Small Business,North,2024-09-13
+1005,Mark Davis,Small Business,West,2023-09-17
+1006,John Miller,Small Business,East,2022-08-06
+1007,Michael Thompson,Consumer,East,2023-11-08
+1008,Aiko Taylor,Consumer,Central,2024-09-08
+1009,John Wilson,Small Business,Central,2024-07-11
+1010,Priya Taylor,Consumer,West,2022-04-23
+1011,Susan Anderson,Consumer,East,2023-11-11
+1012,Liam Davis,Small Business,Central,2022-10-26
+1013,Lisa Young,Consumer,West,2023-06-29
+1014,James Anderson,Consumer,North,2022-06-21
+1015,Sarah Miller,Small Business,Central,2023-02-20
+1016,Susan Davis,Consumer,South,2022-03-15
+1017,Susan Harris,Consumer,Central,2023-04-13
+1018,Nancy Thomas,Small Business,North,2022-05-18
+1019,Jessica Johnson,Corporate,South,2024-01-17
+1020,Thomas Harris,Consumer,West,2022-01-02
+1021,Olivia Rodriguez,Consumer,North,2022-04-16
+1022,Liam Perez,Small Business,South,2022-06-17
+1023,Noah King,Small Business,North,2022-08-20
+1024,James White,Consumer,Central,2022-12-15
+1025,Wei King,Small Business,North,2024-01-20
+1026,Jennifer Thomas,Consumer,South,2022-07-09
+1027,Richard Moore,Consumer,North,2023-03-21
+1028,Emma Taylor,Small Business,East,2022-02-01
+1029,Carlos Brown,Corporate,South,2024-09-13
+1030,Sofia Garcia,Consumer,North,2024-06-05
+1031,Mark Lee,Consumer,North,2022-01-07
+1032,Barbara Garcia,Consumer,East,2022-01-01
+1033,James White,Consumer,East,2023-03-05
+1034,Fatima Robinson,Consumer,East,2024-06-24
+1035,Mark Smith,Corporate,South,2022-10-25
+1036,Thomas Wilson,Small Business,East,2023-09-27
+1037,Charles Smith,Small Business,Central,2022-04-29
+1038,James Smith,Consumer,Central,2022-05-20
+1039,Sofia Sanchez,Consumer,North,2024-04-16
+1040,Thomas Thompson,Corporate,Central,2022-10-12
+1041,Joseph Brown,Small Business,East,2023-12-02
+1042,Thomas Lopez,Small Business,North,2023-10-08
+1043,Jennifer Jackson,Consumer,Central,2022-07-05
+1044,Daniel Sanchez,Consumer,West,2024-08-27
+1045,Aiko Anderson,Small Business,East,2024-08-05
+1046,Mary King,Consumer,Central,2022-12-09
+1047,Joseph Williams,Consumer,South,2023-03-27
+1048,Daniel Miller,Small Business,South,2024-07-13
+1049,James Wilson,Small Business,South,2022-05-29
+1050,Carlos Robinson,Small Business,West,2022-05-13
+1051,Elizabeth Lopez,Consumer,North,2023-06-11
+1052,Anthony Ramirez,Consumer,East,2024-03-11
+1053,Mary Miller,Consumer,North,2023-11-15
+1054,Nancy Sanchez,Consumer,South,2023-12-27
+1055,Noah White,Consumer,North,2022-03-31
+1056,Olivia Johnson,Consumer,West,2022-05-04
+1057,William Brown,Corporate,Central,2023-07-25
+1058,Sandra Hernandez,Consumer,South,2024-06-03
+1059,Lisa Martinez,Consumer,South,2023-12-30
+1060,Karen Moore,Consumer,North,2022-04-25
+1061,Patricia Moore,Consumer,East,2022-02-24
+1062,Richard Anderson,Consumer,West,2022-08-15
+1063,Charles Sanchez,Corporate,North,2023-11-23
+1064,Margaret Moore,Small Business,East,2022-12-18
+1065,Charles Taylor,Consumer,West,2024-03-22
+1066,John Sanchez,Consumer,West,2024-03-02
+1067,Michael Thomas,Consumer,North,2022-02-21
+1068,Elizabeth Thomas,Consumer,Central,2023-04-10
+1069,Jennifer Thomas,Consumer,North,2022-08-08
+1070,Betty Sanchez,Consumer,North,2024-01-19
+1071,Karen Williams,Corporate,Central,2023-01-31
+1072,Mary Wilson,Small Business,North,2024-06-16
+1073,Aiko Gonzalez,Consumer,South,2023-10-29
+1074,Christopher Ramirez,Consumer,South,2022-01-23
+1075,Daniel Anderson,Consumer,North,2024-04-19
+1076,Mary Martin,Small Business,East,2023-05-08
+1077,Sofia Johnson,Small Business,East,2022-12-08
+1078,Jennifer Gonzalez,Small Business,South,2022-11-24
+1079,Sandra Miller,Consumer,East,2022-12-07
+1080,Anthony Miller,Small Business,East,2022-10-02
+1081,John Jones,Small Business,Central,2022-04-30
+1082,John Lewis,Consumer,South,2022-02-11
+1083,Christopher Hernandez,Small Business,South,2023-10-29
+1084,Fatima Wilson,Consumer,South,2024-07-19
+1085,Carlos Martinez,Small Business,North,2024-03-02
+1086,Priya Smith,Consumer,West,2022-06-24
+1087,Carlos Lee,Consumer,West,2023-08-06
+1088,Charles Johnson,Consumer,South,2023-08-15
+1089,Linda Hernandez,Consumer,West,2023-05-05
+1090,Linda Hernandez,Consumer,West,2022-07-17
+1091,Karen Davis,Small Business,South,2023-03-13
+1092,Susan Lee,Small Business,West,2022-12-14
+1093,Emma Martin,Corporate,North,2022-11-24
+1094,Noah Perez,Consumer,South,2022-02-19
+1095,Noah White,Consumer,Central,2023-06-03
+1096,Christopher White,Consumer,South,2022-03-16
+1097,Wei Lopez,Consumer,East,2022-09-13
+1098,Wei Sanchez,Consumer,South,2023-02-07
+1099,Sofia Thompson,Consumer,North,2024-04-23
+1100,Sarah King,Consumer,West,2023-03-26
+1101,Sarah White,Consumer,West,2022-08-20
+1102,Daniel Hernandez,Small Business,South,2024-05-15
+1103,Richard Harris,Consumer,East,2023-11-17
+1104,Sandra Jackson,Consumer,East,2022-10-09
+1105,James Lopez,Corporate,Central,2022-04-24
+1106,Sarah Jones,Consumer,Central,2022-11-14
+1107,John Sanchez,Consumer,South,2023-05-30
+1108,Barbara Johnson,Consumer,West,2023-06-17
+1109,Olivia Perez,Small Business,Central,2023-01-30
+1110,Betty White,Consumer,West,2024-03-13
+1111,Joseph Gonzalez,Consumer,South,2023-12-21
+1112,Joseph Miller,Small Business,East,2022-10-28
+1113,Liam Lee,Consumer,West,2022-08-14
+1114,Betty Thompson,Consumer,Central,2022-05-28
+1115,Anthony Gonzalez,Consumer,Central,2024-09-12
+1116,Sofia Thomas,Small Business,South,2022-02-04
+1117,Barbara Sanchez,Small Business,North,2022-03-28
+1118,Barbara Jones,Corporate,West,2024-04-09
+1119,Robert Gonzalez,Consumer,Central,2023-11-08
+1120,Susan Hernandez,Corporate,West,2023-09-21
+1121,Michael Davis,Corporate,East,2022-07-24
+1122,Joseph Anderson,Consumer,East,2022-08-31
+1123,Elizabeth Lopez,Corporate,South,2022-02-16
+1124,Liam Harris,Consumer,South,2024-03-12
+1125,John Rodriguez,Small Business,South,2024-01-11
+1126,Carlos Wilson,Consumer,North,2022-05-14
+1127,Joseph Ramirez,Consumer,West,2022-08-19
+1128,Carlos Smith,Consumer,South,2022-04-29
+1129,Anthony White,Consumer,South,2023-11-06
+1130,Betty Thompson,Consumer,North,2022-10-10
+1131,Patricia Miller,Consumer,North,2023-11-23
+1132,Priya Walker,Small Business,East,2023-05-30
+1133,Lisa Sanchez,Consumer,Central,2024-05-14
+1134,Patricia Thomas,Consumer,West,2023-04-21
+1135,John Perez,Small Business,South,2024-05-12
+1136,Barbara Lee,Consumer,West,2022-07-23
+1137,Daniel Martin,Consumer,West,2022-11-08
+1138,Christopher Anderson,Consumer,Central,2024-05-07
+1139,Sandra Moore,Consumer,West,2022-10-25
+1140,Charles Miller,Consumer,Central,2022-11-29
+1141,Carlos Johnson,Consumer,South,2023-04-02
+1142,Richard Jones,Consumer,South,2023-12-11
+1143,Christopher Davis,Consumer,North,2022-10-09
+1144,Christopher Robinson,Consumer,North,2022-02-17
+1145,Priya Jackson,Small Business,North,2022-04-22
+1146,Aiko Lewis,Small Business,West,2023-04-22
+1147,Elizabeth Walker,Small Business,North,2024-02-25
+1148,Anthony Lee,Corporate,West,2023-03-29
+1149,Matthew Ramirez,Consumer,Central,2023-08-03
+1150,Jennifer Lewis,Small Business,North,2024-09-25
+1151,John Lee,Consumer,East,2024-01-01
+1152,Noah Martin,Consumer,Central,2024-05-19
+1153,Daniel Garcia,Consumer,Central,2022-12-14
+1154,William Taylor,Consumer,East,2024-08-06
+1155,Michael Martin,Small Business,East,2022-09-15
+1156,Liam Jackson,Small Business,South,2022-10-15
+1157,Michael Taylor,Small Business,Central,2022-02-25
+1158,Matthew Jones,Consumer,West,2023-08-27
+1159,William Brown,Consumer,Central,2023-05-31
+1160,Charles Lopez,Consumer,East,2022-06-20
+1161,Thomas Smith,Consumer,West,2022-08-28
+1162,Margaret White,Consumer,East,2023-07-31
+1163,Charles Lopez,Small Business,Central,2022-08-13
+1164,James Martinez,Consumer,East,2022-07-05
+1165,Emma Perez,Consumer,East,2023-12-08
+1166,Emma Lewis,Consumer,South,2023-01-08
+1167,Sarah Rodriguez,Small Business,East,2024-08-16
+1168,Robert Wilson,Consumer,West,2024-04-17
+1169,Matthew Ramirez,Consumer,East,2022-06-23
+1170,Priya Thompson,Consumer,Central,2022-02-21
+1171,Patricia Anderson,Consumer,North,2024-01-18
+1172,Priya Lopez,Corporate,West,2022-07-12
+1173,Noah Lopez,Consumer,South,2023-03-21
+1174,Sandra Taylor,Consumer,North,2023-12-17
+1175,Emma Garcia,Consumer,Central,2024-01-10
+1176,Carlos Anderson,Consumer,South,2023-02-22
+1177,Wei Williams,Corporate,South,2022-04-30
+1178,Barbara Lewis,Consumer,Central,2023-06-29
+1179,Patricia Martinez,Consumer,North,2022-09-29
+1180,Charles Jones,Small Business,North,2022-08-06
+1181,Charles Lee,Consumer,West,2024-05-21
+1182,Fatima Williams,Consumer,Central,2022-03-10
+1183,Fatima Walker,Consumer,North,2024-02-17
+1184,Patricia Wilson,Consumer,North,2022-07-02
+1185,Fatima Taylor,Small Business,North,2024-02-17
+1186,Mary Ramirez,Small Business,South,2023-03-21
+1187,John Lopez,Small Business,West,2024-05-01
+1188,Richard Lopez,Consumer,South,2022-06-06
+1189,Sofia Thomas,Consumer,East,2023-04-20
+1190,Robert Sanchez,Consumer,Central,2023-07-24
+1191,Carlos Williams,Consumer,East,2023-03-26
+1192,Mary Garcia,Consumer,West,2022-11-19
+1193,Jessica Harris,Consumer,North,2023-04-01
+1194,Jennifer Thompson,Consumer,South,2024-06-18
+1195,Karen Harris,Consumer,North,2024-04-14
+1196,Olivia King,Consumer,Central,2022-02-04
+1197,Noah Robinson,Consumer,South,2022-09-23
+1198,Sarah Thompson,Consumer,East,2023-05-04
+1199,Mary Robinson,Small Business,East,2024-06-29
+1200,Margaret Martin,Consumer,East,2022-11-12
